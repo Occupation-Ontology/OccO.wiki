@@ -2,11 +2,15 @@
 
 The OccO is developed fully in modules using Robot template feature.
 
-Correct OccO contains [9 templates](https://github.com/Occupation-Ontology/OccO/tree/main/src/ontology/Templates)
+Correct OccO contains [10 templates](https://github.com/Occupation-Ontology/OccO/tree/main/src/ontology/Templates)
 
 1. occo_terms.tsv
      
    The template contains all OccO terms except ability and skill and their subClasses with their annotations.
+
+1. occo_obsolete.tsv
+     
+   The template contains deprecated OccO terms with some specific annotations such as obsolete reason.
 
 1. ability_types.tsv
    
