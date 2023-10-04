@@ -77,9 +77,9 @@ Rerun Ontofox to retrieve all the ontology terms from all used external ontologi
 
 ## Make OccO changes
 
-Changes (add/edit a term) should be made in the [OccO template files](https://github.com/Occupation-Ontology/OccO/tree/main/src/ontology/Templates) for OccO terms or the [Ontofox input files](https://github.com/Occupation-Ontology/OccO/tree/main/src/ontology/Ontofox_input) for external ontology terms and run make command to regenerate the OWL files. Most changes should correspond to a single issue on the tracker.
+Changes (add/edit a term) should be made in the [OccO template files](https://github.com/Occupation-Ontology/OccO/tree/main/src/ontology/Templates) for OccO terms or the [Ontofox input files](https://github.com/Occupation-Ontology/OccO/tree/main/src/ontology/Ontofox_input) for external ontology terms and run make command to regenerate the OWL files. It is better to create an [issue tracker](https://github.com/Occupation-Ontology/OccO/issues) before make the changes in the ontology.
 
-Start from a local copy of the `master` branch of the OccO repository. Make sure your local copy is up-to-date. Make your changes on a new branch. 
+Start from a local copy of the `main` branch of the OccO repository. Make sure your local copy is up-to-date. Make your changes on a new branch. 
 
 When you're ready, push your branch to the OccO repository and make a Pull Request (PR) on the GitHub website. The PR will be tested, discussed, adjusted if necessary, then merged. 
 
