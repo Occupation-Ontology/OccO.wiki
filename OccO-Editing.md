@@ -2,7 +2,7 @@
 
 The OccO is developed fully in modules using Robot template feature.
 
-Correct OccO contains [10 templates](https://github.com/Occupation-Ontology/OccO/tree/main/src/ontology/Templates)
+Current OccO contains [10 templates](https://github.com/Occupation-Ontology/OccO/tree/main/src/ontology/Templates)
 
 1. occo_terms.tsv
      
