@@ -96,6 +96,6 @@ Here are the steps with their CLI commands.
 10. open <https://github.com/Occupation-Ontology/OccO/> in your browser and click the "Make Pull Request" button
 11. It's good to assign an OccO developer to review the changes.
 
-When that review is complete, the changes (PR) will be merged to the master branch. 
+When that review is complete, the changes (PR) will be merged to the main branch. 
 
 
