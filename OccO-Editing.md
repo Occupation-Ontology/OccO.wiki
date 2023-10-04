@@ -8,10 +8,6 @@ Correct OccO contains [10 templates](https://github.com/Occupation-Ontology/OccO
      
    The template contains all OccO terms except ability and skill and their subClasses with their annotations.
 
-1. occo_obsolete.tsv
-     
-   The template contains deprecated OccO terms with some specific annotations such as obsolete reason.
-
 1. ability_types.tsv
    
    The template contains the ability and its subClasses with their annotations. 
@@ -43,6 +39,11 @@ Correct OccO contains [10 templates](https://github.com/Occupation-Ontology/OccO
 1. top_skills_axioms.tsv
 
    The template defines skills associated with 'occupation holder' using logic axioms.
+
+1. occo_obsolete.tsv
+     
+   The template contains deprecated OccO terms with some specific annotations such as obsolete reason.
+
 
 The Robot template command is used to convert the templates into the OWL files under the [modules](https://github.com/Occupation-Ontology/OccO/tree/main/src/ontology/Modules) directory.
 
